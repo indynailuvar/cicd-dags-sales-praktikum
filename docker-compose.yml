@@ -1,0 +1,8 @@
+
+services:
+  sales-dag:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sales-dag-practicum:local
+    command: ["python", "-m", "dags.sales_daily_dag"]

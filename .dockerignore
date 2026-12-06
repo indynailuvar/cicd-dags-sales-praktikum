@@ -1,0 +1,14 @@
+
+.venv/
+.git/
+.github/
+**/__pycache__/
+*.py[cod]
+tests/
+scripts/
+README.md
+PANDUAN_PRAKTIKUM_CICD.md
+requirements-dev.txt
+pyproject.toml
+.flake8
+.gitignore
